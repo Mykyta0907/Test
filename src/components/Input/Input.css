@@ -1,0 +1,50 @@
+.input-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.input {
+    min-width: 150px;
+    padding: 8px 56px 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #555ab9;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input:focus {
+    border-color: #3f46a5;
+    box-shadow: 0 0 0 2px rgba(85, 90, 185, 0.2);
+}
+
+.clear-btn {
+    position: absolute;
+    right: 8px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555ab9;
+    line-height: 1;
+}
+
+.clear-btn:hover {
+    color: #3f46a5;
+}
+
+.eye-btn {
+    position: absolute;
+    right: 32px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555ab9;
+    line-height: 1;
+}
+
+.eye-btn:hover {
+    color: #3f46a5;
+}
